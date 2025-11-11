@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yuji Tamariのポートフォリオ</title> <style>
+        /* ページ全体の基本設定 */
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans JP", sans-serif; /* モダンなフォント指定 */
+            line-height: 1.7;          /* 行間を広めにして読みやすく */
+            background-color: #f9f9f9; /* 背景を真っ白ではなく、少しだけグレーに */
+            color: #333;               /* 文字を真っ黒ではなく、濃いグレーに */
+            margin: 0;
+            padding: 0;
+        }
+
+        /* サイト全体の横幅を制限し、中央に配置 */
+        .container {
+            max-width: 900px; /* 最大幅 */
+            margin: 40px auto; /* 上下に40px、左右は自動（=中央揃え） */
+            padding: 0 20px;  /* スマホ表示用に左右に余白 */
+        }
+
+        /* ヘッダー（あなたの名前と紹介） */
+        header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        header h1 {
+            font-size: 2.8rem; /* 1rem = 16px が基本 */
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+        header .subtitle {
+            font-size: 1.1rem;
+            color: #666; /* 少し薄いグレー */
+        }
+
+        /* セクション見出し (Projectsなど) */
+        h2 {
+            font-size: 2rem;
+            font-weight: 600;
+            border-bottom: 2px solid #eee; /* 下線 */
+            padding-bottom: 10px;
+            margin-top: 50px;
+            margin-bottom: 30px;
+        }
+
+        /* プロジェクトカードのグリッド設定 */
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* 画面幅に応じて列数を自動調整 */
+            gap: 25px; /* カードとカードの間隔 */
+        }
+
+        /* プロジェクトカード */
+        .card {
+            background-color: #ffffff; /* カードの背景は白 */
+            border-radius: 8px; /* 角を丸くする */
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05); /* 影を付けて立体感を出す */
+            padding: 25px;
+            transition: transform 0.2s ease-in-out; /* アニメーション */
+        }
+
+        /* カードにマウスを乗せたら少し浮き上がる */
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            font-size: 1.4rem;
+            font-weight: 600;
+            margin-top: 0;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            font-size: 0.95rem;
+            color: #555;
+            margin-bottom: 0;
+        }
+
+        /* フッター */
+        footer {
+            text-align: center;
+            margin-top: 60px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+            color: #999;
+            font-size: 0.9rem;
+        }
+    </style>
+    </head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>玉利 勇児 (Yuji Tamari)</h1>
+            <p class="subtitle">九州大学大学院 システム情報科学府 / データサイエンスと自動運転</p>
+        </header>
+
+        <main>
+            <section class="about">
+                <h2>About Me</h2>
+                <p>
+                    ここに自己紹介文を入れます。私は九州大学大学院システム情報科学府で情報科学を専攻しています。
+                    研究テーマは自動運転におけるインタラクションデザインで、特に車両の「譲り合い」に関する動作を研究しています。
+                    Kaggleでのデータ分析や、コンピュータビジョンにも興味があります。
+                </p>
+            </section>
+
+            <section class="projects">
+                <h2>Projects</h2>
+                <div class="project-grid">
+                    
+                    <div class="card">
+                        <h3>筋トレ姿勢検出アプリ</h3>
+                        <p>ハッカソンで開発。初心者のチームで、コンピュータビジョン(OpenPose)を使い、正しいワークアウトフォームを支援するアプリを作成しました。</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>車両の譲り合い動作の研究</h3>
+                        <p>大学院での研究テーマ。どのような車の動きが「譲られている」という感覚を歩行者や他車両に与えるかを分析しています。</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>Kaggle コンペ参加</h3>
+                        <p>（ここにKaggleでの実績や感想などを書く）例：画像分類やテーブルデータの予測コンペに参加し、特徴量エンジニアリングを学びました。</p>
+                    </div>
+
+                </div>
+            </section>
+
+        </main>
+
+        <footer>
+            <p>&copy; 2025 Yuji Tamari. All rights reserved.</p>
+        </footer>
+
+    </div> </body>
+</html>
